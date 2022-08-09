@@ -1,0 +1,4 @@
+- Footers
+- GitHub
+- Navbars
+- Supplementary Content
