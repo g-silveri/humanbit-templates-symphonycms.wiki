@@ -1,4 +1,5 @@
-- Footers
+- Footer
 - GitHub
-- Navbars
+- Naming and Attribute Order
+- Navbar
 - Supplementary Content
