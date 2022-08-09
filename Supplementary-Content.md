@@ -2,7 +2,7 @@
 
 - [Declaring multiple variables in JavaScript](https://stackoverflow.com/a/694165)
 
-- Properties order:
+- [Attribute order](https://codeguide.co#attribute-order):
 
   ```
   class > href > id > name > type > role > value > title > data > placeholder > aria form: class > id > action > method > enctype
