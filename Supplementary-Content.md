@@ -1,5 +1,7 @@
 - [Keep Bootstrap's tooltips open by default](https://stackoverflow.com/a/56963018)
 
+- [Should You Have a Trailing Slash at the End of URLs?](https://searchfacts.com/url-trailing-slash)
+
 - [Declaring multiple variables in JavaScript](https://stackoverflow.com/a/694165)
 
 - [Attribute order](https://codeguide.co#attribute-order):
