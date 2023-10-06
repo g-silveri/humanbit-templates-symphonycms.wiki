@@ -1,4 +1,4 @@
-# Bootstrap-based form mixin
+# `_form_mixin.scss`
 
 Utility helper built to enable the styling of one of the most complex ecosystems in web development at a glance.
 
