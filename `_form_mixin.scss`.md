@@ -21,3 +21,7 @@ The idea was to set two main logical states (subdivided into smaller steps) to f
 3.  Focus state changes the main properties (color, background color).
 4.  Upon typing or selecting an option, border color and box shadow become active.
 5.  Once value is properly filled and focus state is removed, most of the style returns to its initial state.
+
+## External spacing
+
+Global spacing between individual form elements is controlled by the [`.input_spacing`](https://github.com/g-silveri/humanbit-templates-symphonycms/blob/main/workspace/static/scss/partials/_general.scss) class, which should be applied to an independent outer wrapper as the parent of each element for proper functionality.
