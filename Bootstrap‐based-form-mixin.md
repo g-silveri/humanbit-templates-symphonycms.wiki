@@ -4,14 +4,13 @@ Utility helper built to enable the styling of one of the most complex ecosystems
 
 ## Overview
 
-[This mixin](./blob/main/workspace/static/scss/mixins/_form_mixin.scss) is composed of style parameters set to `null`.
-<br>This technique was chosen to make their redeclaration as *scoped* property-value pair arguments possible, for the sake of readability.
+In [this mixin](./blob/main/workspace/static/scss/mixins/_form_mixin.scss), style parameters are declared as `null` so as to make their redeclaration as *scoped* property-value pair arguments possible for the sake of readability.
 
 ## Behavior
 
-The idea was to set two main logical states (subdivided into smaller steps) to form elements:
+The idea was to establish two primary logical states (each further divided into smaller steps) for `<form>` elements:
 
-1.  Initial state (when the element is untouched).
+1.  Initial/final state (when the element is untouched or complete).
 2.  Transformed state (when the element is interacted with).
 
 <details>
