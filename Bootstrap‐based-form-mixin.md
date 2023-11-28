@@ -23,6 +23,7 @@ The idea was to establish two primary logical states (each further divided into 
   4.  Upon typing or selecting an `<option>`, `border-color` and `box-shadow` become active.
   5.  Once value is properly filled and `:focus` state is removed, most styles return to their initial state.
 
+  **NOTE:** You can start from step 3 (*using the initial palette*) by adding the [`.label-placeholder`](./blob/main/workspace/static/scss/mixins/_form_mixin.scss) class together with [`.form-control`](https://getbootstrap.com/docs/5.3/forms/floating-labels/#example).
   <br>
 </details>
 
